@@ -450,49 +450,140 @@
                 </div>
 
                 <div class="p-8 sm:p-10 space-y-6">
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Intérêt pour les entreprises -->
+                    <section class="bg-emerald-50/70 p-6 sm:p-7 rounded-2xl border border-emerald-200/80">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-700 flex items-center justify-center">
+                                <i class="fa-solid fa-building-shield"></i>
+                            </span>
+                            <h4 class="text-lg font-bold text-slate-900">Pourquoi les entreprises ont-elles intérêt à adopter cette approche ?</h4>
+                        </div>
+                        <p class="text-sm text-slate-700 leading-relaxed mb-4">
+                            Associer l'intelligence artificielle au modèle Zero Trust permet aux entreprises de renforcer la protection de leurs systèmes d'information. Le Zero Trust vérifie chaque demande d'accès au lieu de faire automatiquement confiance à un utilisateur ou à un appareil déjà connecté. L'IA complète cette approche en analysant les activités et en repérant plus rapidement les comportements inhabituels.
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div class="bg-white p-4 rounded-xl border border-emerald-100">
+                                <h5 class="font-bold text-sm text-slate-900 mb-1"><i class="fa-solid fa-eye text-emerald-600 mr-2"></i>Détecter plus tôt</h5>
+                                <p class="text-xs text-slate-600 leading-relaxed">Repérer des connexions inhabituelles, des accès anormaux ou des comportements pouvant signaler un compte compromis.</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-xl border border-emerald-100">
+                                <h5 class="font-bold text-sm text-slate-900 mb-1"><i class="fa-solid fa-lock text-emerald-600 mr-2"></i>Limiter les accès</h5>
+                                <p class="text-xs text-slate-600 leading-relaxed">Adapter les autorisations au niveau de risque et éviter qu'un compte compromis puisse accéder à toutes les ressources.</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-xl border border-emerald-100">
+                                <h5 class="font-bold text-sm text-slate-900 mb-1"><i class="fa-solid fa-clock text-emerald-600 mr-2"></i>Gagner du temps</h5>
+                                <p class="text-xs text-slate-600 leading-relaxed">Aider les équipes informatiques à prioriser les alertes et à concentrer leurs efforts sur les événements les plus suspects.</p>
+                            </div>
+                            <div class="bg-white p-4 rounded-xl border border-emerald-100">
+                                <h5 class="font-bold text-sm text-slate-900 mb-1"><i class="fa-solid fa-shield-halved text-emerald-600 mr-2"></i>Réduire les impacts</h5>
+                                <p class="text-xs text-slate-600 leading-relaxed">Réagir plus rapidement à une compromission afin de limiter les risques d'accès non autorisés et de fuite de données.</p>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-600 mt-4 leading-relaxed">
+                            <strong class="text-slate-800">Point de vigilance :</strong> cette approche doit être déployée progressivement. Les alertes peuvent être erronées et les données analysées doivent être fiables. L'IA ne remplace donc pas les contrôles de sécurité ni l'analyse des équipes informatiques.
+                        </p>
+                    </section>
+
+                    <!-- Article analysé -->
+                    <section class="bg-slate-50 p-6 sm:p-7 rounded-2xl border border-slate-200/80">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="w-10 h-10 rounded-xl bg-indigo-500/10 text-indigo-600 flex items-center justify-center">
+                                <i class="fa-solid fa-newspaper"></i>
+                            </span>
+                            <div>
+                                <span class="text-xs font-mono uppercase tracking-wider text-indigo-600 font-semibold">Article étudié</span>
+                                <h4 class="text-lg font-bold text-slate-900">L'IA défensive : le cadre de Cloudflare pour protéger les entreprises</h4>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-500 mb-3">Source : Blog officiel de Cloudflare</p>
+                        <h5 class="text-sm font-bold text-slate-900 mb-1">Résumé de l'article</h5>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                            Cet article présente l'utilisation de l'intelligence artificielle dans les solutions de sécurité Zero Trust de Cloudflare. L'entreprise explique comment l'analyse des données et des comportements des utilisateurs permet d'identifier des activités inhabituelles. Par exemple, un même compte utilisé depuis deux lieux très éloignés dans un délai incompatible avec un déplacement normal peut déclencher une alerte. Ces signaux permettent d'évaluer le niveau de risque associé à un utilisateur et d'aider les administrateurs à adapter les mesures de sécurité.
+                        </p>
+                        <div class="bg-indigo-50 p-4 rounded-xl border border-indigo-100 mb-4">
+                            <h5 class="text-sm font-bold text-indigo-950 mb-1"><i class="fa-solid fa-bullseye mr-2"></i>Pourquoi cet article est-il pertinent pour ma veille ?</h5>
+                            <p class="text-sm text-indigo-900 leading-relaxed">
+                                Cet article est directement lié à ma problématique car il donne un exemple concret de complémentarité entre l'IA et le Zero Trust. Il montre comment l'analyse comportementale, proche du principe UEBA, peut aider à détecter une compromission et à évaluer le risque en fonction du contexte. Il permet donc de passer de la théorie à un cas d'utilisation professionnel.
+                            </p>
+                        </div>
+                        <a href="https://blog.cloudflare.com/fr-fr/defensive-ai/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-indigo-700 hover:text-indigo-900 transition">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            Consulter l'article de Cloudflare
+                        </a>
+                    </section>
+
+                    <!-- Méthodologie de veille -->
+                    <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
                         <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200/70">
                             <h4 class="font-bold text-slate-900 mb-3 flex items-center gap-2">
                                 <i class="fa-solid fa-rss text-amber-500"></i>
-                                <span>Outils de collecte & Paramétrage</span>
+                                <span>Pourquoi utiliser les flux RSS ?</span>
                             </h4>
-                            <ul class="text-sm text-slate-600 space-y-2.5">
-                                <li><strong class="text-slate-800">Flux RSS :</strong> Centralisation via Feedly (Dossier dédié ANSSI, NIST, ZDNet).</li>
-                                <li><strong class="text-slate-800">Alertes :</strong> Google Alerts configurées sur <code class="font-mono text-xs bg-white px-1.5 py-0.5 rounded border border-slate-200">« Zero Trust » AND « Artificial Intelligence »</code> et <code class="font-mono text-xs bg-white px-1.5 py-0.5 rounded border border-slate-200">« UEBA »</code>.</li>
-                            </ul>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-3">
+                                Les flux RSS me permettent de regrouper automatiquement les nouvelles publications de plusieurs sites spécialisés dans un seul outil, comme Feedly. Je peux ainsi suivre régulièrement des sources fiables (ANSSI, NIST, ZDNet) sans devoir consulter chaque site manuellement.
+                            </p>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                <strong class="text-slate-800">Objectif :</strong> gagner du temps, centraliser les informations et suivre les évolutions techniques publiées par des organismes et médias spécialisés.
+                            </p>
                         </div>
 
                         <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200/70">
                             <h4 class="font-bold text-slate-900 mb-3 flex items-center gap-2">
-                                <i class="fa-solid fa-magnifying-glass-chart text-amber-500"></i>
-                                <span>Analyse & Impacts professionnels</span>
+                                <i class="fa-solid fa-bell text-amber-500"></i>
+                                <span>Pourquoi utiliser Google Alerts ?</span>
                             </h4>
-                            <ul class="text-sm text-slate-600 space-y-2.5">
-                                <li><strong class="text-slate-800">Analyse (UEBA) :</strong> Détection automatisée des anomalies comportementales (horaires, volumes, géolocalisation).</li>
-                                <li><strong class="text-slate-800">Avantages / Limites :</strong> Réduction du temps de réaction (MTTR) mais vigilance requise face aux risques d'empoisonnement des modèles d'IA.</li>
-                            </ul>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-3">
+                                Google Alerts me permet de recevoir des notifications lorsqu'un nouveau contenu correspondant à mes mots-clés apparaît sur le Web. J'ai choisi des recherches comme « Zero Trust » associé à « Artificial Intelligence », ainsi que « UEBA », pour rester informé des nouveaux articles, études et actualités liés à mon sujet.
+                            </p>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                <strong class="text-slate-800">Objectif :</strong> ne pas passer à côté d'une nouvelle information pertinente et découvrir des publications qui ne figurent pas forcément dans les flux RSS que je suis.
+                            </p>
                         </div>
-                    </div>
+                    </section>
 
+                    <!-- Bilan personnel -->
                     <div class="bg-amber-50/80 p-6 rounded-2xl border border-amber-200/80">
                         <h4 class="font-bold text-amber-950 mb-1.5 text-sm uppercase tracking-wider flex items-center gap-2">
                             <i class="fa-solid fa-lightbulb text-amber-600"></i>
                             <span>Bilan & Apports personnels</span>
                         </h4>
                         <p class="text-sm text-amber-900 leading-relaxed">
-                            Cette activité m'a permis d'automatiser ma collecte d'informations ciblées, de structurer une analyse critique de sources officielles (ANSSI, NIST), et d'appréhender les enjeux cruciaux des infrastructures sécurisées de demain.
+                            Cette veille m'a permis de comprendre comment l'intelligence artificielle peut renforcer une architecture Zero Trust en améliorant l'analyse des comportements et la détection des anomalies. J'ai également appris à organiser une recherche d'informations avec deux outils complémentaires : les flux RSS pour centraliser les publications de sources choisies et Google Alerts pour être averti de nouveaux contenus sur des mots-clés précis. Cette démarche m'aide à suivre les évolutions de la cybersécurité et à identifier leurs applications concrètes en entreprise.
                         </p>
                     </div>
 
+                    <!-- Sources et références consultées -->
+                    <section class="pt-6 border-t border-slate-100">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="w-10 h-10 rounded-xl bg-slate-900/5 text-slate-700 flex items-center justify-center">
+                                <i class="fa-solid fa-book-open"></i>
+                            </span>
+                            <div>
+                                <span class="text-xs font-mono uppercase tracking-wider text-amber-700 font-semibold">Références</span>
+                                <h4 class="text-lg font-bold text-slate-900">Sources et articles consultés</h4>
+                            </div>
+                        </div>
+                        <ol class="space-y-3 text-sm text-slate-700 list-decimal pl-5">
+                            <li><strong>ANSSI — Modèle Zero Trust, collection Les Essentiels (juin 2025).</strong><br><a class="text-indigo-700 hover:text-indigo-900 underline break-all" href="https://messervices.cyber.gouv.fr/guides/modele-zero-trust" target="_blank" rel="noopener noreferrer">https://messervices.cyber.gouv.fr/guides/modele-zero-trust</a></li>
+                            <li><strong>ANSSI — Sécuriser un système IA agentique (octobre 2026).</strong><br><a class="text-indigo-700 hover:text-indigo-900 underline break-all" href="https://cyber.gouv.fr/en/technological-and-cybersecurity-challenges/artificial-intelligence-ai/" target="_blank" rel="noopener noreferrer">https://cyber.gouv.fr/en/technological-and-cybersecurity-challenges/artificial-intelligence-ai/</a></li>
+                            <li><strong>NIST — Special Publication 800-207 : Zero Trust Architecture.</strong><br><a class="text-indigo-700 hover:text-indigo-900 underline break-all" href="https://csrc.nist.gov/pubs/sp/800/207/final" target="_blank" rel="noopener noreferrer">https://csrc.nist.gov/pubs/sp/800/207/final</a></li>
+                            <li><strong>Gartner — CISO's Guide: 3 Zero-Trust Use Cases to Secure AI (17 juillet 2026).</strong><br><a class="text-indigo-700 hover:text-indigo-900 underline break-all" href="https://www.gartner.com/en/documents/8145329" target="_blank" rel="noopener noreferrer">https://www.gartner.com/en/documents/8145329</a></li>
+                            <li><strong>Zscaler / ThreatLabz — What Is Zero Trust Architecture? (VPN Risk Report 2026).</strong><br><a class="text-indigo-700 hover:text-indigo-900 underline break-all" href="https://www.zscaler.com/resources/security-terms-glossary/what-is-zero-trust-architecture" target="_blank" rel="noopener noreferrer">https://www.zscaler.com/resources/security-terms-glossary/what-is-zero-trust-architecture</a></li>
+                            <li><strong>SFEIR — Zero Trust : définition et enjeux (mis à jour le 29 septembre 2026).</strong><br><a class="text-indigo-700 hover:text-indigo-900 underline break-all" href="https://www.sfeir.com/concepts/zero-trust/" target="_blank" rel="noopener noreferrer">https://www.sfeir.com/concepts/zero-trust/</a></li>
+                            <li><strong>Cloudflare — L'IA défensive : protéger les entreprises.</strong><br><a class="text-indigo-700 hover:text-indigo-900 underline break-all" href="https://blog.cloudflare.com/fr-fr/defensive-ai/" target="_blank" rel="noopener noreferrer">https://blog.cloudflare.com/fr-fr/defensive-ai/</a></li>
+                        </ol>
+                    </section>
+
                     <div class="pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4">
                         <div class="text-xs font-mono text-slate-500">
-                            <strong>Sources :</strong> ANSSI, NIST SP 800-207, Gartner • <strong>Mise à jour :</strong> Novembre 2026
+                            <strong>Mise à jour :</strong> Décembre 2026
                         </div>
-                        <a href="Veille_Technologique.pdf" target="_blank" class="inline-flex items-center gap-2 text-sm font-semibold bg-slate-900 text-white px-5 py-3 rounded-xl shadow hover:bg-slate-800 transition">
+                        <a href="Veille_Technologique.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold bg-slate-900 text-white px-5 py-3 rounded-xl shadow hover:bg-slate-800 transition">
                             <i class="fa-solid fa-file-pdf text-amber-400"></i>
                             <span>Consulter la fiche complète (PDF)</span>
                         </a>
                     </div>
+                </div>
                 </div>
             </div>
         </div>
